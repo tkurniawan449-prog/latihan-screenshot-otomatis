@@ -1,3 +1,4 @@
-- url: https://www.example.com/
-  output: shot.png
-  height: 800
+- url: https://github.com/
+  output: github.png
+  width: 1280
+  height: 900
