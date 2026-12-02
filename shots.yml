@@ -2,3 +2,13 @@
   output: github.png
   width: 1280
   height: 900
+
+- url: https://www.wikipedia.org/
+  output: wikipedia.png
+  width: 1280
+  height: 900
+
+- url: https://www.python.org/
+  output: python.png
+  width: 1280
+  height: 900
